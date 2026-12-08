@@ -1,6 +1,6 @@
-# Rate-Normalized Spatio-Temporal Flood Wave Forecasting and Multi-Year Infrastructure Exposure Across Bihar Subdistricts (2021–2026)
+# Rate-Normalized Spatio-Temporal Flood Wave Forecasting and Multi-Year Infrastructure Exposure Across Bihar Blocks (2021–2026)
 
-**Author:** Prashant Kumar Jha  
+**Authors:** Prashant Kumar Jha, Neha Raj  
 **Working Paper:** SSRN Abstract ID `7797478`
 
 ## Overview
@@ -20,4 +20,3 @@ This repository provides the reproducible analytical pipeline, hydrological feat
 ## Reproducibility
 ```bash
 pip install -r requirements.txt
-
